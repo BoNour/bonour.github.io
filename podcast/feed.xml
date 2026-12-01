@@ -18,6 +18,45 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>ChatGPT unusual activity detected: six causes, six fixes</title>
+    <itunes:title>ChatGPT unusual activity detected: six causes, six fixes</itunes:title>
+    <link>https://whizi.io/resources/chatgpt-unusual-activity/</link>
+    <guid isPermaLink="false">whizi-field-notes-0004-chatgpt-unusual-activity</guid>
+    <pubDate>Tue, 01 Dec 2026 04:02:00 +0000</pubDate>
+    <description><![CDATA[<p>The message means OpenAI paused your session after traffic that looked automated. It is not a ban. Six causes, from VPNs and iCloud Private Relay to the app itself, each with its own fix.</p><p>Full guide: <a href="https://whizi.io/resources/chatgpt-unusual-activity/">ChatGPT unusual activity detected</a>. Prices per model: <a href="https://whizi.io/tools/model-cost-index/">AI model cost index</a>.</p>]]></description>
+    <enclosure url="https://bonour.github.io/podcast/chatgpt-unusual-activity.mp3" length="857443" type="audio/mpeg"/>
+    <itunes:duration>107</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Is there a Claude Code free trial? Seven routes, checked</title>
+    <itunes:title>Is there a Claude Code free trial? Seven routes, checked</itunes:title>
+    <link>https://whizi.io/resources/claude-code-free-trial/</link>
+    <guid isPermaLink="false">whizi-field-notes-0003-claude-code-free-trial</guid>
+    <pubDate>Tue, 01 Dec 2026 04:01:00 +0000</pubDate>
+    <description><![CDATA[<p>No trial at checkout and no Claude Code on the Free plan. The one free week is a 7-day guest pass from a Pro or Max subscriber. We checked all seven routes on 9 November 2026.</p><p>Full guide: <a href="https://whizi.io/resources/claude-code-free-trial/">Is there a Claude Code free trial? Seven routes, checked</a>. Prices per model: <a href="https://whizi.io/tools/model-cost-index/">AI model cost index</a>.</p>]]></description>
+    <enclosure url="https://bonour.github.io/podcast/claude-code-free-trial.mp3" length="736235" type="audio/mpeg"/>
+    <itunes:duration>92</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>ChatGPT Go vs Plus: the $8 plan runs the free model</title>
+    <itunes:title>ChatGPT Go vs Plus: the $8 plan runs the free model</itunes:title>
+    <link>https://whizi.io/resources/chatgpt-go-vs-plus/</link>
+    <guid isPermaLink="false">whizi-field-notes-0002-chatgpt-go-vs-plus</guid>
+    <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
+    <description><![CDATA[<p>Go and Free run the same model, GPT-6 Luna. Plus runs GPT-6 Sol. The $8 buys bigger allowances on the free model; the $20 buys a better model, deep research, Sites and no ads.</p><p>Full guide: <a href="https://whizi.io/resources/chatgpt-go-vs-plus/">ChatGPT Go vs Plus</a>. Prices per model: <a href="https://whizi.io/tools/model-cost-index/">AI model cost index</a>.</p>]]></description>
+    <enclosure url="https://bonour.github.io/podcast/chatgpt-go-vs-plus.mp3" length="778866" type="audio/mpeg"/>
+    <itunes:duration>97</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Gemini vs Grok: two different bets on knowing things first</title>
     <itunes:title>Gemini vs Grok: two different bets on knowing things first</itunes:title>
     <link>https://whizi.io/resources/gemini-vs-grok/</link>
